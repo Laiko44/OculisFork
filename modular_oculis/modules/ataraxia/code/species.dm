@@ -3,12 +3,8 @@
 	id = SPECIES_NULLFORM
 	mutantbrain = /obj/item/organ/brain/nullform
 	meat = /obj/item/food/meat/slab/nullform
-	mutant_organs = list(
-		/obj/item/organ/tail/monkey = "Monkey",
-	)
 	inherent_traits = list(
 		TRAIT_NO_BLOOD_OVERLAY,
-		TRAIT_NO_DNA_COPY,
 		TRAIT_NO_UNDERWEAR,
 		TRAIT_LESSER_HUMANOID,
 		TRAIT_ANALGESIA,
