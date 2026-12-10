@@ -25,7 +25,7 @@
 	var/recycling_efficiency = 1
 	/// Items available from the machine's radial menu.
 	var/static/list/printable_items = list(
-		/obj/item/food/monkeycube = 1,
+		/obj/item/food/monkeycube/nullform = 1,
 		/obj/item/stack/biomass = 1,
 		/obj/item/slime_breeding_pellet = 2,
 	)
@@ -111,7 +111,7 @@
 	if(istype(tool, /obj/item/food/monkeycube))
 		biomass = round(biomass + BIOMASS_MONKEY_YIELD, 0.01)
 		qdel(tool)
-		to_chat(user, span_notice("You recycle a monkey cube into [BIOMASS_MONKEY_YIELD] biomass."))
+		to_chat(user, span_notice("You recycle a creature cube into [BIOMASS_MONKEY_YIELD] biomass."))
 		balloon_alert(user, "biomass inserted")
 		return ITEM_INTERACT_SUCCESS
 	if(!istype(tool, /obj/item/stack/biomass))
@@ -182,7 +182,7 @@
 			if(mob_type::biomass_value > 0)
 				species_costs[mob_type] = mob_type::biomass_value * BIOMASS_PRINT_COST_MULTIPLIER
 
-	. = list(/mob/living/carbon/human/species/monkey = 1)
+	. = list(/mob/living/carbon/human/species/nullform = 1)
 	for(var/mob_type in baseline_species + GLOB.unlocked_xenofauna)
 		.[mob_type] = species_costs[mob_type]
 

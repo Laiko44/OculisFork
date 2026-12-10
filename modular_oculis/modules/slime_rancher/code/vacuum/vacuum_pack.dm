@@ -548,7 +548,7 @@
 	var/list/choices = list()
 	var/list/species_by_label = list()
 	for(var/atom/species as anything in catalog)
-		var/species_name = ispath(species, /mob/living/carbon/human/species/monkey) ? "monkey" : species::name
+		var/species_name = ispath(species, /mob/living/carbon/human/species/nullform) ? "nullform" : species::name
 		var/label = "[species_name] - [catalog[species]] biomass"
 		choices[label] = image(icon = species::icon, icon_state = species::icon_state)
 		species_by_label[label] = species
