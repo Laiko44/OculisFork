@@ -10391,6 +10391,7 @@
 #include "modular_oculis\modules\astar\code\weighting\turfs.dm"
 #include "modular_oculis\modules\ataraxia\code\bodyparts.dm"
 #include "modular_oculis\modules\ataraxia\code\cube.dm"
+#include "modular_oculis\modules\ataraxia\code\language.dm"
 #include "modular_oculis\modules\ataraxia\code\meat.dm"
 #include "modular_oculis\modules\ataraxia\code\nullform.dm"
 #include "modular_oculis\modules\ataraxia\code\species.dm"

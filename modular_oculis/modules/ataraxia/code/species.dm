@@ -6,7 +6,6 @@
 	inherent_traits = list(
 		TRAIT_NO_BLOOD_OVERLAY,
 		TRAIT_NO_UNDERWEAR,
-		TRAIT_LESSER_HUMANOID,
 		TRAIT_ANALGESIA,
 	)
 	changesource_flags = MIRROR_BADMIN | WABBAJACK | MIRROR_PRIDE | MIRROR_MAGIC | ERT_SPAWN | SLIME_EXTRACT
@@ -22,6 +21,7 @@
 	)
 	fire_overlay = "monkey"
 	gib_anim = "gibbed-m"
+	species_language_holder = /datum/language_holder/nullform
 
 	payday_modifier = 1.5
 
