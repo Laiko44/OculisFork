@@ -446,7 +446,7 @@
 
 /// Anything sucked up that isn't a slime gets ground down instead of stored.
 /obj/item/vacuum_pack/proc/is_recyclable(mob/living/target)
-	if(ismonkey(target))
+	if(HAS_TRAIT(target, TRAIT_RECYCLABLE))
 		return TRUE
 	var/mob/living/basic/basic_target = target
 	return istype(basic_target) && !isslime(basic_target) && basic_target.biomass_value > 0

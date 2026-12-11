@@ -131,7 +131,7 @@
 
 /// Returns the base biomass supplied by an eligible creature, scaled by how much it's been nomed on or whacked already
 /obj/machinery/biomass_recycler/proc/recycle_value(mob/living/target)
-	if(ismonkey(target))
+	if(HAS_TRAIT(target, TRAIT_RECYCLABLE))
 		return BIOMASS_MONKEY_YIELD
 	var/mob/living/basic/basic_target = target
 	if(!istype(basic_target))
@@ -149,7 +149,7 @@
 		if(feedback)
 			user.balloon_alert(user, "recycler unavailable")
 		return FALSE
-	if(ismonkey(target) && !IS_UNCONSCIOUS_OR_CRIT(target))
+	if(HAS_TRAIT(target, TRAIT_RECYCLABLE) && !IS_UNCONSCIOUS_OR_CRIT(target))
 		if(feedback)
 			user.balloon_alert(user, "monkey is too alert")
 		return FALSE
