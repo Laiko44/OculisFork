@@ -25,7 +25,7 @@
 	var/recycling_efficiency = 1
 	/// Items available from the machine's radial menu.
 	var/static/list/printable_items = list(
-		/obj/item/food/monkeycube/nullform = 1,
+		/obj/item/food/monkeycube/instaman = 1,
 		/obj/item/stack/biomass = 1,
 		/obj/item/slime_breeding_pellet = 2,
 	)
@@ -182,7 +182,7 @@
 			if(mob_type::biomass_value > 0)
 				species_costs[mob_type] = mob_type::biomass_value * BIOMASS_PRINT_COST_MULTIPLIER
 
-	. = list(/mob/living/carbon/human/species/nullform = 1)
+	. = list(/mob/living/carbon/human/species/instaman = 1)
 	for(var/mob_type in baseline_species + GLOB.unlocked_xenofauna)
 		.[mob_type] = species_costs[mob_type]
 
